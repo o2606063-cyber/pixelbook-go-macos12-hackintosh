@@ -1,0 +1,12 @@
+# 822 MB 安装盘镜像走 GitHub Releases，不进 Git
+*.img
+
+# 刷机前备份的原厂整片固件：含本机序列号 / HWID / MRC 数据，绝对不要提交
+stock-atlas-*.rom
+stock-atlas-*.rom.sha1
+
+# 本机杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

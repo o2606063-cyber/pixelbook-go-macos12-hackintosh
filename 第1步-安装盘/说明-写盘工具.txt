@@ -1,0 +1,9 @@
+第 1 步用到的写盘工具 Rufus（第三方，免费）
+下载地址：https://rufus.ie/   （选 "Portable" 版，免安装）
+写盘方法见教程正文「第 2 步」：设备选 U 盘 → 选择下载好的 Pixelbook-Go-macOS12-USB.img → 开始。
+
+安装盘镜像（822 MB，放在 GitHub Releases，不在 Git 仓库里）：
+  下载地址：https://github.com/o2606063-cyber/pixelbook-go-macos12-hackintosh/releases/latest
+  文件名  ：Pixelbook-Go-macOS12-USB.img
+  大小    ：861,929,472 字节（约 822 MB）
+  SHA256  ：37F124799A9314E30A75D1AE8E730CC6A5453D9B6E7A22DD2EBDF93AB4B69A21
